@@ -1,0 +1,48 @@
+.sidebar {
+  position: fixed;
+  top: 70px;              /* same as your header height */
+  left: 0;
+  height: calc(100vh - 70px);
+  background-color: #24292e;
+  color: white;
+  transition: width 0.3s ease;
+  overflow: hidden;
+  padding-top: 15px;
+}
+
+.sidebar.open {
+  width: 220px;
+}
+
+.sidebar.close {
+  width: 70px;
+}
+
+.toggle-btn {
+  width: 100%;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 10px 0;
+}
+
+.menu-item {
+  padding: 15px 20px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background 0.2s ease;
+}
+
+.menu-item:hover {
+  background-color: #3a4149;
+}
+
+.role {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  color: #61dafb;
+  font-weight: bold;
+}
